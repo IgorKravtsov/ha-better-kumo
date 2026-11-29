@@ -186,7 +186,7 @@ depending on the kind, `room` `{id, name}`, `floor` `{id, name}`, `status`, `cha
 absent places are omitted.
 
 Office kinds (existing): `nudge`, `knock`, `entered_room`, `left_room`, `joined_floor`, `online`, `offline`,
-`status`, `nearby_chat`.
+`status`, `nearby_chat`, `broadcast` (someone started a broadcast; `person` is the host).
 
 **New** (better-kumo-app branch `relay-chat-events`): kind `message`, sent for every
 chat message in every channel (direct, group, public, threads) except my own.
