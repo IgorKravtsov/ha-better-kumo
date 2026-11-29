@@ -36,7 +36,8 @@ event entities.
   `group`, `channel` for a public channel, or `other`), `mentions_me`, `thread` and `at`. Filter on the attributes in a condition, for example
   `mentions_me` is `true` or `channel_type` is `direct`. Your own messages are not sent by the relay.
 - **Office events** (`event.kumospace_office_events`), one event type per kind: `nudge`, `knock`,
-  `entered_room`, `left_room`, `joined_floor`, `online`, `offline`, `status`, `nearby_chat`. A kind this version
+  `entered_room`, `left_room`, `joined_floor`, `online`, `offline`, `status`, `nearby_chat`, `broadcast`
+  (someone started a broadcast; `person` is the host, needs a relay that logs broadcasts). A kind this version
   does not know (from a newer relay) shows as `other`. Attributes: `kind`, `person`, `person_id`, `room`, `floor`,
   `status`, `chat`, `text` and `at`, each only when the event has it.
 

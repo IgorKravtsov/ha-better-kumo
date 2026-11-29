@@ -78,6 +78,7 @@ async def test_entities_start_unknown(hass: HomeAssistant, deliver) -> None:
         "offline",
         "status",
         "nearby_chat",
+        "broadcast",
         "other",
     ]
 

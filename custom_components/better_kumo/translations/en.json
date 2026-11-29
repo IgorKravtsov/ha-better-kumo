@@ -120,6 +120,7 @@
               "offline": "Offline",
               "status": "Status changed",
               "nearby_chat": "Nearby chat",
+              "broadcast": "Broadcast",
               "other": "Other"
             }
           },

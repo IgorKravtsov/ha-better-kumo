@@ -41,6 +41,7 @@ OFFICE_EVENT_TYPES = (
     "offline",
     "status",
     "nearby_chat",
+    "broadcast",
 )
 
 
